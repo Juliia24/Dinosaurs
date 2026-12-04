@@ -1,16 +1,21 @@
-public class Raptor extends Dinosaur{
+public class Raptor extends Dinosaur implements Dinosaur.Carnivore {
 
-    public Raptor(String name, int health){
-        super(name, health);
+    //private String sound = "Rrrrrr!";
+    public Raptor(String name, int health, String sound){
+        super(name, health, sound);
+
 
     }
+
+
+
     @Override
     public void escape(){
         System.out.println("Раптор "+getName()+" тихо перепрыгнул через забор и крадется сквозь джунгли!");
     }
     @Override
-    public void Hunger(){
-        System.out.println("Голод раптора составляет "+getHunger());
+    public void makeSound(){
+        System.out.println("Голод раптора составляет "+getSound());
     }
 
 }

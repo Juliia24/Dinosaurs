@@ -2,10 +2,12 @@ public abstract class Dinosaur {
     private String name;
     private int health;
     private int hunger;
-    public Dinosaur(String name, int health){
+    private String sound;
+    public Dinosaur(String name, int health, String sound){
         this.name = name;
         this.health = health;
         this.hunger = 0;
+        this.sound=sound;
     }
     public String getName(){ //получение имени динозавра
         return this.name;
@@ -19,6 +21,10 @@ public abstract class Dinosaur {
     }
     public int getHealth(){ //получение здоровья динозавра
         return this.health;
+    }
+
+    public String getSound() {
+        return sound;
     }
     public void setHealth(int health){
         if (health<=0){
@@ -34,5 +40,12 @@ public abstract class Dinosaur {
         return this.hunger;
     }
     public abstract void escape(); //передвижение динозавров
-    public abstract void Hunger();
+    public abstract void makeSound();
+
+    interface Carnivore{
+
+    }
+    interface Herbivore{
+
+    }
 }

@@ -4,9 +4,9 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
       Dinosaur[] island = new Dinosaur[3];
-      island[0] = new Raptor("Альфа", 50);
-      island[1] = new Raptor("Бета", 60);
-      island[2] = new T_rex("Рекси", 90);
+      island[0] = new Raptor("Альфа", 50, "Rrrr!");
+      island[1] = new Raptor("Бета", 60, "Rrrr!");
+      island[2] = new T_rex("Рекси", 90, "Rrrr!");
       Scanner in = new Scanner(System.in);
 
       while (true) {
@@ -25,7 +25,7 @@ public class Main {
         //weapons[0] = new Pistol(30);
         //weapons[1] = new Shok(10);
 
-        Security guard = new Security();
+        Food guard = new Food();
         guard.integrityCheck(island);
 
       }
